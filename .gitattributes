@@ -1,0 +1,9 @@
+# Normalize line endings for text sources (cross-platform safe)
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.json text eol=lf
+
+# Treat these as binary / non-diffable (all small, so no LFS needed)
+*.joblib binary
+*.ipynb  -text

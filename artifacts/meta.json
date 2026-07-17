@@ -1,0 +1,55 @@
+{
+  "comp_median": 2325.0,
+  "feature_cols": [
+    "Store",
+    "DayOfWeek",
+    "Promo",
+    "CompetitionDistance",
+    "SchoolHoliday",
+    "StateHoliday",
+    "StoreType",
+    "Assortment",
+    "PromoInterval",
+    "Month",
+    "Day",
+    "WeekOfYear",
+    "Year",
+    "store_dow_mean"
+  ],
+  "categorical_cols": [
+    "StoreType",
+    "Assortment",
+    "PromoInterval",
+    "StateHoliday"
+  ],
+  "category_levels": {
+    "StoreType": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "Assortment": [
+      "a",
+      "b",
+      "c"
+    ],
+    "PromoInterval": [
+      "Feb,May,Aug,Nov",
+      "Jan,Apr,Jul,Oct",
+      "Mar,Jun,Sept,Dec"
+    ],
+    "StateHoliday": [
+      "0",
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  "train_end": "2015-07-31",
+  "future_start": "2015-08-01",
+  "future_end": "2015-09-17",
+  "backtest_rmspe": 0.156,
+  "backtest_rmspe_std": 0.019,
+  "lightgbm_version": "4.6.0"
+}

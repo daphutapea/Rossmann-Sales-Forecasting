@@ -1,0 +1,11 @@
+streamlit==1.44.0
+# Pinned to the training environment so the saved model unpickles cleanly:
+lightgbm==4.6.0
+scikit-learn==1.6.1
+pandas==2.2.2
+numpy==1.26.4
+joblib==1.5.1
+matplotlib==3.9.4
+# Notebook-only (analysis, not needed to run the app):
+statsmodels==0.14.4
+scipy==1.13.1

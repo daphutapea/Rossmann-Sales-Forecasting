@@ -1,0 +1,19 @@
+# --- Data: not committed (train.csv alone is ~37 MB). See README for the download command. ---
+data/
+
+# --- Working files produced during analysis ---
+dm_daily_losses.csv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- Tooling / editor / OS ---
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
